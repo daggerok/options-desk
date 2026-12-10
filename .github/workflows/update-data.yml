@@ -27,6 +27,8 @@
 name: Update options data
 
 on:
+  # STOPPED 2026-12-10 (owner): options-desk is legacy (gex replaced it), its GitHub Pages site is removed and this workflow is
+  # disabled in the repo's Actions settings. Nothing runs it any more; the schedule below stays commented out on purpose
   # schedule:
   #   # # The script is resumable, so more runs simply grow the cache faster.
   #   # - cron: "0 0-3 * * 0-6"
